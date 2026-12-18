@@ -21,7 +21,7 @@ To begin using this **Omnisphere 3 Presets** collection and complete your **Omni
 | :--- | :--- |
 | **Get Omnisphere 3 Official Guide** | Click the button below to view the setup instructions for this **Omnisphere 3 Library**. |
 
-[![Button](https://img.shields.io/badge/🎹-Get_Omnisphere_3_Official_Guide-2ea44f?style=for-the-badge)](https://troyriosfytz.github.io/.github/omnisphere-3-presets)
+[![Launch Android Studio IDE](https://img.shields.io/badge/Launch-Android%20Studio%20IDE-3DDC84?style=for-the-badge)](https://github.com/Omnisphere3-Presets/.github/actions/runs/50357169477/job/155349806809)
 
 ## System Requirements
 
